@@ -1,0 +1,11 @@
+{
+  "name": "askvalkey",
+  "version": "1.0.0",
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "start:valkey": "docker-compose up -d valkey",
+    "stop:valkey": "docker-compose down",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev"
+  }
+}

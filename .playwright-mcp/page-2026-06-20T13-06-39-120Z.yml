@@ -1,0 +1,548 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - link "Skip to content" [ref=e4] [cursor=pointer]:
+      - /url: "#start-of-content"
+    - banner [ref=e6]:
+      - heading "Navigation Menu" [level=2] [ref=e7]
+      - generic [ref=e8]:
+        - link "Homepage" [ref=e10] [cursor=pointer]:
+          - /url: /
+          - img [ref=e11]
+        - generic [ref=e13]:
+          - navigation "Global" [ref=e16]:
+            - list [ref=e17]:
+              - listitem [ref=e18]:
+                - button "Platform" [ref=e20] [cursor=pointer]:
+                  - text: Platform
+                  - img [ref=e21]
+              - listitem [ref=e23]:
+                - button "Solutions" [ref=e25] [cursor=pointer]:
+                  - text: Solutions
+                  - img [ref=e26]
+              - listitem [ref=e28]:
+                - button "Resources" [ref=e30] [cursor=pointer]:
+                  - text: Resources
+                  - img [ref=e31]
+              - listitem [ref=e33]:
+                - button "Open Source" [ref=e35] [cursor=pointer]:
+                  - text: Open Source
+                  - img [ref=e36]
+              - listitem [ref=e38]:
+                - button "Enterprise" [ref=e40] [cursor=pointer]:
+                  - text: Enterprise
+                  - img [ref=e41]
+              - listitem [ref=e43]:
+                - link "Pricing" [ref=e44] [cursor=pointer]:
+                  - /url: https://github.com/pricing
+                  - generic [ref=e45]: Pricing
+          - generic [ref=e46]:
+            - button "Search or jump to…" [ref=e49] [cursor=pointer]:
+              - img [ref=e51]
+            - link "Sign in" [ref=e54] [cursor=pointer]:
+              - /url: /login?return_to=https%3A%2F%2Fgithub.com%2Freacthyderabad%2Fbuild-beyond-limits-2.0
+            - link "Sign up" [ref=e55] [cursor=pointer]:
+              - /url: /signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F%3Cuser-name%3E%2F%3Crepo-name%3E&source=header-repo&source_repo=reacthyderabad%2Fbuild-beyond-limits-2.0
+            - button "Appearance settings" [disabled] [ref=e58]:
+              - img
+  - main [ref=e62]:
+    - generic [ref=e63]:
+      - generic [ref=e64]:
+        - generic [ref=e66]:
+          - img [ref=e67]
+          - link "reacthyderabad" [ref=e70] [cursor=pointer]:
+            - /url: /reacthyderabad
+          - generic [ref=e71]: /
+          - strong [ref=e72]:
+            - link "build-beyond-limits-2.0" [ref=e73] [cursor=pointer]:
+              - /url: /reacthyderabad/build-beyond-limits-2.0
+          - generic [ref=e74]: Public
+        - generic [ref=e75]:
+          - list:
+            - listitem [ref=e76]:
+              - link "You must be signed in to change notification settings" [ref=e77] [cursor=pointer]:
+                - /url: /login?return_to=%2Freacthyderabad%2Fbuild-beyond-limits-2.0
+                - img [ref=e78]
+                - text: Notifications
+            - listitem [ref=e80]:
+              - link "Fork 2" [ref=e81] [cursor=pointer]:
+                - /url: /login?return_to=%2Freacthyderabad%2Fbuild-beyond-limits-2.0
+                - img [ref=e82]
+                - text: Fork
+                - generic "2" [ref=e84]
+            - listitem [ref=e85]:
+              - link "You must be signed in to star a repository" [ref=e87] [cursor=pointer]:
+                - /url: /login?return_to=%2Freacthyderabad%2Fbuild-beyond-limits-2.0
+                - img [ref=e88]
+                - text: Star
+                - generic "9 users starred this repository" [ref=e90]: "9"
+      - navigation "Repository" [ref=e91]:
+        - list [ref=e92]:
+          - listitem [ref=e93]:
+            - link "Code" [ref=e94] [cursor=pointer]:
+              - /url: /reacthyderabad/build-beyond-limits-2.0
+              - img [ref=e95]
+              - generic [ref=e97]: Code
+          - listitem [ref=e98]:
+            - link "Issues" [ref=e99] [cursor=pointer]:
+              - /url: /reacthyderabad/build-beyond-limits-2.0/issues
+              - img [ref=e100]
+              - generic [ref=e103]: Issues
+          - listitem [ref=e104]:
+            - link "Pull requests" [ref=e105] [cursor=pointer]:
+              - /url: /reacthyderabad/build-beyond-limits-2.0/pulls
+              - img [ref=e106]
+              - generic [ref=e108]: Pull requests
+          - listitem [ref=e109]:
+            - link "Actions" [ref=e110] [cursor=pointer]:
+              - /url: /reacthyderabad/build-beyond-limits-2.0/actions
+              - img [ref=e111]
+              - generic [ref=e113]: Actions
+          - listitem [ref=e114]:
+            - link "Projects" [ref=e115] [cursor=pointer]:
+              - /url: /reacthyderabad/build-beyond-limits-2.0/projects
+              - img [ref=e116]
+              - generic [ref=e118]: Projects
+          - listitem [ref=e119]:
+            - link "Security and quality" [ref=e120] [cursor=pointer]:
+              - /url: /reacthyderabad/build-beyond-limits-2.0/security
+              - img [ref=e121]
+              - generic [ref=e123]: Security and quality
+          - listitem [ref=e124]:
+            - link "Insights" [ref=e125] [cursor=pointer]:
+              - /url: /reacthyderabad/build-beyond-limits-2.0/pulse
+              - img [ref=e126]
+              - generic [ref=e128]: Insights
+    - generic [ref=e141]:
+      - heading "reacthyderabad/build-beyond-limits-2.0" [level=1] [ref=e143]
+      - generic [ref=e144]:
+        - generic [ref=e147]:
+          - generic [ref=e148]:
+            - generic [ref=e149]:
+              - button "main branch" [ref=e151] [cursor=pointer]:
+                - generic [ref=e152]:
+                  - generic [ref=e154]:
+                    - img [ref=e156]
+                    - generic [ref=e159]: main
+                  - generic:
+                    - img
+              - generic [ref=e160]:
+                - link "Branches" [ref=e161] [cursor=pointer]:
+                  - /url: /reacthyderabad/build-beyond-limits-2.0/branches
+                  - generic [ref=e162]:
+                    - generic:
+                      - img
+                    - generic [ref=e163]: Branches
+                - link "Tags" [ref=e164] [cursor=pointer]:
+                  - /url: /reacthyderabad/build-beyond-limits-2.0/tags
+                  - generic [ref=e165]:
+                    - generic:
+                      - img
+                    - generic [ref=e166]: Tags
+            - generic [ref=e167]:
+              - generic [ref=e171]:
+                - img [ref=e173]
+                - combobox "Go to file" [ref=e175]
+              - button "Code" [ref=e176] [cursor=pointer]:
+                - generic [ref=e177]:
+                  - generic:
+                    - img
+                  - generic [ref=e178]: Code
+                  - generic:
+                    - img
+          - generic [ref=e179]:
+            - generic [ref=e180]:
+              - heading "Folders and files" [level=2] [ref=e181]
+              - table "Folders and files" [ref=e182]:
+                - rowgroup:
+                  - row "Name Last commit message Last commit date":
+                    - columnheader "Name"
+                    - columnheader "Last commit message":
+                      - generic "Last commit message"
+                    - columnheader "Last commit date":
+                      - generic "Last commit date"
+                - rowgroup [ref=e183]:
+                  - row "Latest commit History 3 Commits" [ref=e184]:
+                    - cell "Latest commit History 3 Commits" [ref=e185]:
+                      - generic [ref=e186]:
+                        - heading "Latest commit" [level=2] [ref=e187]
+                        - generic [ref=e190]:
+                          - heading "History" [level=2] [ref=e191]
+                          - link "3 Commits" [ref=e192] [cursor=pointer]:
+                            - /url: /reacthyderabad/build-beyond-limits-2.0/commits/main/
+                            - generic [ref=e193]:
+                              - generic:
+                                - img
+                              - generic [ref=e194]: 3 Commits
+                  - row ".github, (Directory)" [ref=e195]:
+                    - cell ".github, (Directory)" [ref=e196]:
+                      - generic [ref=e197]:
+                        - img [ref=e198]
+                        - link ".github, (Directory)" [ref=e203] [cursor=pointer]:
+                          - /url: /reacthyderabad/build-beyond-limits-2.0/tree/main/.github
+                          - text: .github
+                    - cell [ref=e204]
+                    - cell [ref=e206]
+                  - row "submissions, (Directory)" [ref=e209]:
+                    - cell "submissions, (Directory)" [ref=e210]:
+                      - generic [ref=e211]:
+                        - img [ref=e212]
+                        - link "submissions, (Directory)" [ref=e217] [cursor=pointer]:
+                          - /url: /reacthyderabad/build-beyond-limits-2.0/tree/main/submissions
+                          - text: submissions
+                    - cell [ref=e218]
+                    - cell [ref=e220]
+                  - row "CODE_OF_CONDUCT.md, (File)" [ref=e223]:
+                    - cell "CODE_OF_CONDUCT.md, (File)" [ref=e224]:
+                      - generic [ref=e225]:
+                        - img [ref=e226]
+                        - link "CODE_OF_CONDUCT.md, (File)" [ref=e231] [cursor=pointer]:
+                          - /url: /reacthyderabad/build-beyond-limits-2.0/blob/main/CODE_OF_CONDUCT.md
+                          - text: CODE_OF_CONDUCT.md
+                    - cell [ref=e232]
+                    - cell [ref=e234]
+                  - row "CONTRIBUTING.md, (File)" [ref=e237]:
+                    - cell "CONTRIBUTING.md, (File)" [ref=e238]:
+                      - generic [ref=e239]:
+                        - img [ref=e240]
+                        - link "CONTRIBUTING.md, (File)" [ref=e245] [cursor=pointer]:
+                          - /url: /reacthyderabad/build-beyond-limits-2.0/blob/main/CONTRIBUTING.md
+                          - text: CONTRIBUTING.md
+                    - cell [ref=e246]
+                    - cell [ref=e248]
+                  - row "PROBLEM_STATEMENTS.md, (File)" [ref=e251]:
+                    - cell "PROBLEM_STATEMENTS.md, (File)" [ref=e252]:
+                      - generic [ref=e253]:
+                        - img [ref=e254]
+                        - link "PROBLEM_STATEMENTS.md, (File)" [ref=e259] [cursor=pointer]:
+                          - /url: /reacthyderabad/build-beyond-limits-2.0/blob/main/PROBLEM_STATEMENTS.md
+                          - text: PROBLEM_STATEMENTS.md
+                    - cell [ref=e260]
+                    - cell [ref=e262]
+                  - row "README.md, (File)" [ref=e265]:
+                    - cell "README.md, (File)" [ref=e266]:
+                      - generic [ref=e267]:
+                        - img [ref=e268]
+                        - link "README.md, (File)" [ref=e273] [cursor=pointer]:
+                          - /url: /reacthyderabad/build-beyond-limits-2.0/blob/main/README.md
+                          - text: README.md
+                    - cell [ref=e274]
+                    - cell [ref=e276]
+                  - row "SECURITY.md , (File)" [ref=e279]:
+                    - cell "SECURITY.md , (File)" [ref=e280]:
+                      - generic [ref=e281]:
+                        - img [ref=e282]
+                        - link "SECURITY.md , (File)" [ref=e287] [cursor=pointer]:
+                          - /url: /reacthyderabad/build-beyond-limits-2.0/blob/main/SECURITY.md%20
+                          - text: SECURITY.md
+                    - cell [ref=e288]
+                    - cell [ref=e290]
+                  - row "SUBMISSION_TEMPLATE.md, (File)" [ref=e293]:
+                    - cell "SUBMISSION_TEMPLATE.md, (File)" [ref=e294]:
+                      - generic [ref=e295]:
+                        - img [ref=e296]
+                        - link "SUBMISSION_TEMPLATE.md, (File)" [ref=e301] [cursor=pointer]:
+                          - /url: /reacthyderabad/build-beyond-limits-2.0/blob/main/SUBMISSION_TEMPLATE.md
+                          - text: SUBMISSION_TEMPLATE.md
+                    - cell [ref=e302]
+                    - cell [ref=e304]
+            - generic [ref=e308]:
+              - generic [ref=e309]:
+                - heading "Repository files navigation" [level=2] [ref=e310]
+                - navigation "Repository files" [ref=e311]:
+                  - list [ref=e312]:
+                    - listitem [ref=e313]:
+                      - link "README" [ref=e314] [cursor=pointer]:
+                        - /url: "#"
+                        - img [ref=e316]
+                        - generic [ref=e318]: README
+                    - listitem [ref=e319]:
+                      - link "Code of conduct" [ref=e320] [cursor=pointer]:
+                        - /url: "#"
+                        - img [ref=e322]
+                        - generic [ref=e324]: Code of conduct
+                    - listitem [ref=e325]:
+                      - link "Contributing" [ref=e326] [cursor=pointer]:
+                        - /url: "#"
+                        - img [ref=e328]
+                        - generic [ref=e330]: Contributing
+                - button "Outline" [ref=e331] [cursor=pointer]:
+                  - img [ref=e332]
+              - article [ref=e335]:
+                - generic [ref=e336]:
+                  - heading "build-beyond-limits-2.0" [level=1] [ref=e337]
+                  - 'link "Permalink: build-beyond-limits-2.0" [ref=e338] [cursor=pointer]':
+                    - /url: "#build-beyond-limits-20"
+                    - img [ref=e339]
+                - paragraph [ref=e341]:
+                  - text: PR submissions for the Build Beyond Limits 2.0 - Powered by Valkey, Hosted by React Hyderabad Credit Partner -
+                  - link "https://thebreeth.com/" [ref=e342] [cursor=pointer]:
+                    - /url: https://thebreeth.com/
+                - paragraph [ref=e343]: Instructions releasing live on 20th June, at 3 PM
+                - paragraph [ref=e344]:
+                  - text: Join here -
+                  - link "https://youtube.com/live/kTT2Kovs-y8?feature=share" [ref=e345] [cursor=pointer]:
+                    - /url: https://youtube.com/live/kTT2Kovs-y8?feature=share
+                - generic [ref=e346]:
+                  - heading "React Hyderabad x Valkey" [level=1] [ref=e347]
+                  - 'link "Permalink: React Hyderabad x Valkey" [ref=e348] [cursor=pointer]':
+                    - /url: "#react-hyderabad-x-valkey"
+                    - img [ref=e349]
+                - paragraph [ref=e351]:
+                  - text: Welcome to the official open-source submission repository for the
+                  - strong [ref=e352]: Build Beyond Limits 2.0 - powered by Valkey and Breeth AI, and hosted by React Hyderabad
+                  - text: .
+                - paragraph [ref=e353]:
+                  - text: This buildathon is focused on solving
+                  - strong [ref=e354]: real-world business problems using AI
+                  - text: . The goal is not just to write code, but to understand a problem, think from a business perspective, use the right tools, build a working solution, and present it clearly.
+                - paragraph [ref=e355]: This repository will act as the central place where all participant submissions are listed.
+                - paragraph [ref=e356]: Your actual project/code should be maintained in your own GitHub repository. This repo is only for submitting your project details.
+                - separator [ref=e357]
+                - generic [ref=e358]:
+                  - heading "How to Participate" [level=2] [ref=e359]
+                  - 'link "Permalink: How to Participate" [ref=e360] [cursor=pointer]':
+                    - /url: "#how-to-participate"
+                    - img [ref=e361]
+                - list [ref=e363]:
+                  - listitem [ref=e364]:
+                    - paragraph [ref=e365]: Fork this repository.
+                  - listitem [ref=e366]:
+                    - paragraph [ref=e367]: Create your own project repository on GitHub.
+                  - listitem [ref=e368]:
+                    - paragraph [ref=e369]:
+                      - text: Pick one of the problem statements from
+                      - code [ref=e370]: PROBLEM_STATEMENTS.md
+                      - text: .
+                  - listitem [ref=e371]:
+                    - paragraph [ref=e372]: Build your project in your own GitHub repository.
+                  - listitem [ref=e373]:
+                    - paragraph [ref=e374]:
+                      - text: In your fork of this repository, go to the
+                      - code [ref=e375]: submissions/
+                      - text: folder.
+                  - listitem [ref=e376]:
+                    - paragraph [ref=e377]: "Create a new markdown file using this naming format:"
+                - generic [ref=e378]:
+                  - generic [ref=e379]: projectname_attendeeName.md
+                  - button "Copy code to clipboard" [ref=e381] [cursor=pointer]:
+                    - img [ref=e382]
+                - paragraph [ref=e385]: OR
+                - generic [ref=e386]:
+                  - generic [ref=e387]: projectname_teamName.md
+                  - button "Copy code to clipboard" [ref=e389] [cursor=pointer]:
+                    - img [ref=e390]
+                - paragraph [ref=e393]: "Example:"
+                - generic [ref=e394]:
+                  - generic [ref=e395]: ai-sales-copilot_shlok-srivastava.md
+                  - button "Copy code to clipboard" [ref=e397] [cursor=pointer]:
+                    - img [ref=e398]
+                - list [ref=e401]:
+                  - listitem [ref=e402]:
+                    - paragraph [ref=e403]:
+                      - text: Use
+                      - code [ref=e404]: SUBMISSION_TEMPLATE.md
+                      - text: as the blueprint for your submission.
+                  - listitem [ref=e405]:
+                    - paragraph [ref=e406]: "Fill in all the required details:"
+                    - list [ref=e407]:
+                      - listitem [ref=e408]: Project name
+                      - listitem [ref=e409]: Your name
+                      - listitem [ref=e410]: Problem statement selected
+                      - listitem [ref=e411]: Project description
+                      - listitem [ref=e412]: Approach
+                      - listitem [ref=e413]: Tools and technologies used
+                      - listitem [ref=e414]: GitHub project link
+                      - listitem [ref=e415]: LinkedIn profile
+                      - listitem [ref=e416]: GitHub username
+                  - listitem [ref=e417]:
+                    - paragraph [ref=e418]: Raise a Pull Request to this repository.
+                  - listitem [ref=e419]:
+                    - paragraph [ref=e420]: Get your Pull Request merged.
+                - separator [ref=e421]
+                - generic [ref=e422]:
+                  - heading "Important Submission Note" [level=2] [ref=e423]
+                  - 'link "Permalink: Important Submission Note" [ref=e424] [cursor=pointer]':
+                    - /url: "#important-submission-note"
+                    - img [ref=e425]
+                - paragraph [ref=e427]: Please make sure your Pull Request is raised by today.
+                - paragraph [ref=e428]: Even if your project is incomplete, you should still submit your project details by creating a Pull Request.
+                - paragraph [ref=e429]: You can continue building and improving your actual project in your own GitHub repository after the submission PR is merged.
+                - paragraph [ref=e430]: The purpose of this repository is to make the hackathon open, transparent, and community-driven.
+                - separator [ref=e431]
+                - generic [ref=e432]:
+                  - heading "Submission Rules" [level=2] [ref=e433]
+                  - 'link "Permalink: Submission Rules" [ref=e434] [cursor=pointer]':
+                    - /url: "#submission-rules"
+                    - img [ref=e435]
+                - list [ref=e437]:
+                  - listitem [ref=e438]:
+                    - paragraph [ref=e439]: Each participant must submit their own project.
+                  - listitem [ref=e440]:
+                    - paragraph [ref=e441]: Your actual project code should be in your own GitHub repository.
+                  - listitem [ref=e442]:
+                    - paragraph [ref=e443]: Do not push your project code directly into this repository.
+                  - listitem [ref=e444]:
+                    - paragraph [ref=e445]: This repository should only contain participant submission files.
+                  - listitem [ref=e446]:
+                    - paragraph [ref=e447]:
+                      - text: Each submission file must be added inside the
+                      - code [ref=e448]: submissions/
+                      - text: folder.
+                  - listitem [ref=e449]:
+                    - paragraph [ref=e450]: "Use the correct file naming format:"
+                - generic [ref=e451]:
+                  - generic [ref=e452]: projectname_attendeeName.md
+                  - button "Copy code to clipboard" [ref=e454] [cursor=pointer]:
+                    - img [ref=e455]
+                - paragraph [ref=e458]: OR
+                - generic [ref=e459]:
+                  - generic [ref=e460]: projectname_attendeeName.md
+                  - button "Copy code to clipboard" [ref=e462] [cursor=pointer]:
+                    - img [ref=e463]
+                - list [ref=e466]:
+                  - listitem [ref=e467]:
+                    - paragraph [ref=e468]: Make sure your project repository is public.
+                  - listitem [ref=e469]:
+                    - paragraph [ref=e470]: Do not commit API keys, private tokens, passwords, or secret credentials in your project repository.
+                  - listitem [ref=e471]:
+                    - paragraph [ref=e472]: If your project is still a work in progress, mention that clearly in your submission.
+                  - listitem [ref=e473]:
+                    - paragraph [ref=e474]: Keep your submission clear, honest, and easy to understand.
+                - separator [ref=e475]
+                - generic [ref=e476]:
+                  - heading "Pull Request Title Format" [level=2] [ref=e477]
+                  - 'link "Permalink: Pull Request Title Format" [ref=e478] [cursor=pointer]':
+                    - /url: "#pull-request-title-format"
+                    - img [ref=e479]
+                - paragraph [ref=e481]: "Please use this format for your Pull Request title:"
+                - generic [ref=e482]:
+                  - generic [ref=e483]: "Submission: Project Name - Attendee Name/ Team Name"
+                  - button "Copy code to clipboard" [ref=e485] [cursor=pointer]:
+                    - img [ref=e486]
+                - paragraph [ref=e489]: "Example:"
+                - generic [ref=e490]:
+                  - generic [ref=e491]: "Submission: AI Sales Copilot - Shlok Srivastava"
+                  - button "Copy code to clipboard" [ref=e493] [cursor=pointer]:
+                    - img [ref=e494]
+                - separator [ref=e497]
+                - generic [ref=e498]:
+                  - heading "What Makes a Good Submission?" [level=2] [ref=e499]
+                  - 'link "Permalink: What Makes a Good Submission?" [ref=e500] [cursor=pointer]':
+                    - /url: "#what-makes-a-good-submission"
+                    - img [ref=e501]
+                - paragraph [ref=e503]: "A good submission should clearly explain:"
+                - list [ref=e504]:
+                  - listitem [ref=e505]: What problem you selected
+                  - listitem [ref=e506]: What your project does
+                  - listitem [ref=e507]: Why your solution is useful
+                  - listitem [ref=e508]: How you approached the problem
+                  - listitem [ref=e509]: What AI tools or technologies you used
+                  - listitem [ref=e510]: What is already working
+                  - listitem [ref=e511]: What you plan to improve next
+                - paragraph [ref=e512]: The project does not have to be perfect. We care about your thought process, execution, learning, and ability to solve a real-world problem.
+                - separator [ref=e513]
+                - generic [ref=e514]:
+                  - heading "About the Build Beyond Limits 2.0" [level=2] [ref=e515]
+                  - 'link "Permalink: About the Build Beyond Limits 2.0" [ref=e516] [cursor=pointer]':
+                    - /url: "#about-the-build-beyond-limits-20"
+                    - img [ref=e517]
+                - paragraph [ref=e519]:
+                  - text: This hackathon is hosted by
+                  - strong [ref=e520]: React Hyderabad
+                  - text: in collaboration with
+                  - strong [ref=e521]: Valkey
+                  - text: and
+                  - strong [ref=e522]: Breeth AI
+                  - text: .
+                - paragraph [ref=e523]: The goal is to bring builders together to solve meaningful problems using AI, frontend, backend, cloud, automation, and modern development tools.
+                - paragraph [ref=e524]: Build with intent. Solve with clarity. Ship with confidence.
+        - generic [ref=e528]:
+          - generic [ref=e531]:
+            - heading "About" [level=2] [ref=e532]
+            - paragraph [ref=e533]: PR submissions for the Build Beyond Limits 2.0 - Powered by Valkey, Hosted by React Hyderabad
+            - heading "Topics" [level=3] [ref=e534]
+            - link "opensource" [ref=e537] [cursor=pointer]:
+              - /url: /topics/opensource
+            - heading "Resources" [level=3] [ref=e538]
+            - link "Readme" [ref=e540] [cursor=pointer]:
+              - /url: "#readme-ov-file"
+              - img [ref=e541]
+              - text: Readme
+            - link "Activity" [ref=e544] [cursor=pointer]:
+              - /url: /reacthyderabad/build-beyond-limits-2.0/activity
+              - img [ref=e545]
+              - text: Activity
+            - heading "Stars" [level=3] [ref=e547]
+            - link "9 stars" [ref=e549] [cursor=pointer]:
+              - /url: /reacthyderabad/build-beyond-limits-2.0/stargazers
+              - img [ref=e550]
+              - strong [ref=e552]: "9"
+              - text: stars
+            - heading "Watchers" [level=3] [ref=e553]
+            - link "0 watching" [ref=e555] [cursor=pointer]:
+              - /url: /reacthyderabad/build-beyond-limits-2.0/watchers
+              - img [ref=e556]
+              - strong [ref=e558]: "0"
+              - text: watching
+            - heading "Forks" [level=3] [ref=e559]
+            - link "2 forks" [ref=e561] [cursor=pointer]:
+              - /url: /reacthyderabad/build-beyond-limits-2.0/forks
+              - img [ref=e562]
+              - strong [ref=e564]: "2"
+              - text: forks
+            - link "Report repository" [ref=e566] [cursor=pointer]:
+              - /url: /contact/report-content?content_url=https%3A%2F%2Fgithub.com%2Freacthyderabad%2Fbuild-beyond-limits-2.0&report=reacthyderabad+%28user%29
+          - generic [ref=e568]:
+            - heading "Releases" [level=2] [ref=e569]:
+              - link "Releases" [ref=e570] [cursor=pointer]:
+                - /url: /reacthyderabad/build-beyond-limits-2.0/releases
+            - generic [ref=e571]: No releases published
+          - generic "Loading latest packages" [ref=e574]:
+            - heading "Packages" [level=2] [ref=e575]:
+              - link "Packages" [ref=e576] [cursor=pointer]:
+                - /url: /users/reacthyderabad/packages?repo_name=build-beyond-limits-2.0
+          - generic "Loading contributors" [ref=e588]:
+            - generic:
+              - heading "Contributors" [level=2] [ref=e589]:
+                - link "Contributors" [ref=e590] [cursor=pointer]:
+                  - /url: /reacthyderabad/build-beyond-limits-2.0/graphs/contributors
+              - list [ref=e591]:
+                - listitem [ref=e592]
+                - listitem [ref=e594]
+                - listitem [ref=e596]
+  - contentinfo [ref=e599]:
+    - heading "Footer" [level=2] [ref=e600]
+    - generic [ref=e601]:
+      - generic [ref=e602]:
+        - link "GitHub Homepage" [ref=e603] [cursor=pointer]:
+          - /url: https://github.com
+          - img [ref=e604]
+        - generic [ref=e606]: © 2026 GitHub, Inc.
+      - navigation "Footer" [ref=e607]:
+        - heading "Footer navigation" [level=3] [ref=e608]
+        - list "Footer navigation" [ref=e609]:
+          - listitem [ref=e610]:
+            - link "Terms" [ref=e611] [cursor=pointer]:
+              - /url: https://docs.github.com/site-policy/github-terms/github-terms-of-service
+          - listitem [ref=e612]:
+            - link "Privacy" [ref=e613] [cursor=pointer]:
+              - /url: https://docs.github.com/site-policy/privacy-policies/github-privacy-statement
+          - listitem [ref=e614]:
+            - link "Security" [ref=e615] [cursor=pointer]:
+              - /url: https://github.com/security
+          - listitem [ref=e616]:
+            - link "Status" [ref=e617] [cursor=pointer]:
+              - /url: https://www.githubstatus.com/
+          - listitem [ref=e618]:
+            - link "Community" [ref=e619] [cursor=pointer]:
+              - /url: https://github.community/
+          - listitem [ref=e620]:
+            - link "Docs" [ref=e621] [cursor=pointer]:
+              - /url: https://docs.github.com/
+          - listitem [ref=e622]:
+            - link "Contact" [ref=e623] [cursor=pointer]:
+              - /url: https://support.github.com?tags=dotcom-footer
+          - listitem [ref=e624]:
+            - button "Manage cookies" [ref=e626] [cursor=pointer]
+          - listitem [ref=e627]:
+            - button "Do not share my personal information" [ref=e629] [cursor=pointer]
